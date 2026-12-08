@@ -1,0 +1,475 @@
+<mxfile host="app.diagrams.net" pages="4">
+  <diagram id="w09-0" name="01 Choice">
+    <mxGraphModel dx="1597" dy="822" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=0;fontSize=26;fontStyle=1;align=left;verticalAlign=top;fillColor=#fa6800;strokeColor=#C73500;fontColor=#000000;" value="CIT 140 Week 9 — 01 Choice" vertex="1">
+          <mxGeometry height="35" width="1000" x="40" y="5" as="geometry" />
+        </mxCell>
+        <mxCell id="prompt" parent="1" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=16;fontStyle=1;fillColor=#dae8fc;gradientColor=#7ea6e0;strokeColor=#6c8ebf;" value="Archive Problem: The current process depends on a desk clerk copying a paper slip into a shared spreadsheet, then sending the paper slip to a runner. The issue is that the request can move forward before anyone catches a missing destination or missing information needed by the destination keeper. By the time the keeper discovers a problem, the request has already been&#xa;handed off and has to come back to the clerk for clarification. Manually entering the same information also leaves room for human error, and unrestricted spreadsheet editing would be another concern if permissions are not controlled. We have not been given an actual error rate or time baseline, so these are process risks rather than measured results.&#xa;&#xa;Boundary: This design starts when a requester gives the desk a request and ends when the correct keeper acknowledges receipt, or the request is returned for clarification. Retrieving records, processing&#xa;payments, changing archive equipment" vertex="1">
+          <mxGeometry height="210" width="1090" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-27" parent="1" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fixedHeader=1;tableRender=collapsed;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;fontStyle=1" value="Options Comparison" vertex="1">
+          <mxGeometry height="420" width="580" x="10" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-28" parent="MVATHw5-VSXownZHb5dM-27" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="41" width="580" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-29" parent="MVATHw5-VSXownZHb5dM-28" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=light-dark(#FFFFFF,#FFFFFF);pointerEvents=1;fontStyle=1;fontColor=light-dark(#000000,#000000);gradientColor=light-dark(#000000,#A9C4EB);" value="Options Considered" vertex="1">
+          <mxGeometry height="41" width="134" as="geometry">
+            <mxRectangle height="41" width="134" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-30" parent="MVATHw5-VSXownZHb5dM-28" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=light-dark(#FFFFFF,#FFFFFF);pointerEvents=1;fontColor=light-dark(#000000,#000000);gradientColor=light-dark(#000000,#A9C4EB);" value="Option A- Improve existing workflow&amp;nbsp;" vertex="1">
+          <mxGeometry height="41" width="224" x="134" as="geometry">
+            <mxRectangle height="41" width="224" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-31" parent="MVATHw5-VSXownZHb5dM-28" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=light-dark(#FFFFFF,#FFFFFF);pointerEvents=1;fontColor=light-dark(#000000,#000000);gradientColor=light-dark(#000000,#A9C4EB);" value="Option B- Small request Interface" vertex="1">
+          <mxGeometry height="41" width="222" x="358" as="geometry">
+            <mxRectangle height="41" width="222" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-32" parent="MVATHw5-VSXownZHb5dM-27" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="117" width="580" y="71" as="geometry" />
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-33" parent="MVATHw5-VSXownZHb5dM-32" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=light-dark(#FFFFFF,#FFFFFF);pointerEvents=1;fontStyle=1;fontColor=light-dark(#000000,#000000);gradientColor=light-dark(#000000,#A9C4EB);" value="Requirements requested" vertex="1">
+          <mxGeometry height="117" width="134" as="geometry">
+            <mxRectangle height="117" width="134" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-34" parent="MVATHw5-VSXownZHb5dM-32" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=light-dark(#FFFFFF,#FFFFFF);pointerEvents=1;fontColor=light-dark(#000000,#000000);gradientColor=light-dark(#000000,#A9C4EB);" value="Standardized columns and manual checks could improve efficiency and tracking, but still leaves room for human error.&amp;nbsp;" vertex="1">
+          <mxGeometry height="117" width="224" x="134" as="geometry">
+            <mxRectangle height="117" width="224" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-35" parent="MVATHw5-VSXownZHb5dM-32" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=light-dark(#FFFFFF,#FFFFFF);pointerEvents=1;fontColor=light-dark(#000000,#000000);gradientColor=light-dark(#000000,#A9C4EB);" value="Required fields in an interface, directory checks, and role specific views can guide workflow and reduce human error.&amp;nbsp;&amp;nbsp;" vertex="1">
+          <mxGeometry height="117" width="222" x="358" as="geometry">
+            <mxRectangle height="117" width="222" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-36" parent="MVATHw5-VSXownZHb5dM-27" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="117" width="580" y="188" as="geometry" />
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-37" parent="MVATHw5-VSXownZHb5dM-36" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=light-dark(#FFFFFF,#FFFFFF);pointerEvents=1;fontStyle=1;fontColor=light-dark(#000000,#000000);gradientColor=light-dark(#000000,#A9C4EB);" value="Existing limits" vertex="1">
+          <mxGeometry height="117" width="134" as="geometry">
+            <mxRectangle height="117" width="134" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-38" parent="MVATHw5-VSXownZHb5dM-36" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=light-dark(#FFFFFF,#FFFFFF);pointerEvents=1;fontColor=light-dark(#000000,#000000);gradientColor=light-dark(#000000,#A9C4EB);" value="Keeps familiar spreadsheet and handoff process checked by staff.&amp;nbsp;" vertex="1">
+          <mxGeometry height="117" width="224" x="134" as="geometry">
+            <mxRectangle height="117" width="224" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-39" parent="MVATHw5-VSXownZHb5dM-36" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=light-dark(#FFFFFF,#FFFFFF);pointerEvents=1;fontColor=light-dark(#000000,#000000);gradientColor=light-dark(#000000,#A9C4EB);" value="Uses existing directory as the source, any lookup method or locked down fields would need to be designed and scalable.&amp;nbsp;" vertex="1">
+          <mxGeometry height="117" width="222" x="358" as="geometry">
+            <mxRectangle height="117" width="222" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-40" parent="MVATHw5-VSXownZHb5dM-27" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="115" width="580" y="305" as="geometry" />
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-41" parent="MVATHw5-VSXownZHb5dM-40" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=light-dark(#FFFFFF,#FFFFFF);pointerEvents=1;fontStyle=1;fontColor=light-dark(#000000,#000000);gradientColor=light-dark(#000000,#A9C4EB);" value="Tradeoff" vertex="1">
+          <mxGeometry height="115" width="134" as="geometry">
+            <mxRectangle height="115" width="134" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-42" parent="MVATHw5-VSXownZHb5dM-40" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=light-dark(#FFFFFF,#FFFFFF);pointerEvents=1;fontColor=light-dark(#000000,#000000);gradientColor=light-dark(#000000,#A9C4EB);" value="Lower disruption and probably less training, but still manual process. No costs identified but could be cost savings.&amp;nbsp;" vertex="1">
+          <mxGeometry height="115" width="224" x="134" as="geometry">
+            <mxRectangle height="115" width="224" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-43" parent="MVATHw5-VSXownZHb5dM-40" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=light-dark(#FFFFFF,#FFFFFF);pointerEvents=1;fontColor=light-dark(#000000,#000000);gradientColor=light-dark(#000000,#A9C4EB);" value="More standardized workflow reducting human error and intervention but requires design, testing, implementation, training of staff, and approval. No estimates for cost savings.&amp;nbsp;" vertex="1">
+          <mxGeometry height="115" width="222" x="358" as="geometry">
+            <mxRectangle height="115" width="222" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-44" parent="1" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=16;fontStyle=1;fillColor=#dae8fc;gradientColor=#7ea6e0;strokeColor=#6c8ebf;" value="Decision: Approach B. &#xa;I would rather address the point where the mistake starts instead of adding more manual checks to the same spreadsheet. The tradeoff is that the interface takes more effort to build, potentially initial cost, and training for staff. Until approved, the paper process must remain available so the archive can continue operating.&#xa;" vertex="1">
+          <mxGeometry height="90" width="1070" x="10" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-45" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#60a917;fontColor=#ffffff;strokeColor=#2D7600;fontSize=8;" value="Request" vertex="1">
+          <mxGeometry height="20" width="50" x="690" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-46" edge="1" parent="1" source="MVATHw5-VSXownZHb5dM-45" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="MVATHw5-VSXownZHb5dM-48" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="820" y="485" as="sourcePoint" />
+            <mxPoint x="920" y="485" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-47" connectable="0" parent="MVATHw5-VSXownZHb5dM-46" style="edgeLabel;resizable=0;html=1;inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;;align=center;verticalAlign=middle;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=8;" value="Paper Slip" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-59" edge="1" parent="1" source="MVATHw5-VSXownZHb5dM-48" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="MVATHw5-VSXownZHb5dM-50">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-48" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=9;fillColor=#6a00ff;strokeColor=#3700CC;fontColor=#ffffff;" value="Data Clerk" vertex="1">
+          <mxGeometry height="20" width="60" x="685" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-49" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fontSize=9;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Shared&lt;div&gt;Spreadsheet&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="60" x="810" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-50" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fontSize=9;fillColor=#fa6800;strokeColor=#C73500;fontColor=#000000;" value="New Request?" vertex="1">
+          <mxGeometry height="50" width="70" x="680" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-52" edge="1" parent="1" source="MVATHw5-VSXownZHb5dM-50" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="MVATHw5-VSXownZHb5dM-60" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="790" y="485" as="sourcePoint" />
+            <mxPoint x="820" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-53" connectable="0" parent="MVATHw5-VSXownZHb5dM-52" style="edgeLabel;resizable=0;html=1;inheritText=1;;align=center;verticalAlign=middle;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="NO" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-54" edge="1" parent="1" source="MVATHw5-VSXownZHb5dM-50" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="MVATHw5-VSXownZHb5dM-64" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="820" y="565" as="sourcePoint" />
+            <mxPoint x="715" y="515" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-55" connectable="0" parent="MVATHw5-VSXownZHb5dM-54" style="edgeLabel;resizable=0;html=1;inheritText=1;;align=center;verticalAlign=middle;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="YES" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-57" edge="1" parent="1" source="MVATHw5-VSXownZHb5dM-48" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="MVATHw5-VSXownZHb5dM-49" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="820" y="475" as="sourcePoint" />
+            <mxPoint x="920" y="475" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-58" connectable="0" parent="MVATHw5-VSXownZHb5dM-57" style="edgeLabel;resizable=0;html=1;inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;;align=center;verticalAlign=middle;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=8;" value="Manual Load" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-60" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#60a917;fontColor=#ffffff;strokeColor=#2D7600;fontSize=8;" value="Obtain Clarification" vertex="1">
+          <mxGeometry height="35" width="60" x="810" y="432.5" as="geometry" />
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-61" edge="1" parent="1" source="MVATHw5-VSXownZHb5dM-60" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="MVATHw5-VSXownZHb5dM-49" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="820" y="545" as="sourcePoint" />
+            <mxPoint x="920" y="545" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-62" connectable="0" parent="MVATHw5-VSXownZHb5dM-61" style="edgeLabel;resizable=0;html=1;inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;;align=center;verticalAlign=middle;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=9;" value="Update" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-63" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=9;fillColor=#6a00ff;strokeColor=#3700CC;fontColor=#ffffff;" value="Outgoing Tray" vertex="1">
+          <mxGeometry height="20" width="60" x="685" y="565" as="geometry" />
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-65" edge="1" parent="1" source="MVATHw5-VSXownZHb5dM-64" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="MVATHw5-VSXownZHb5dM-63">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-64" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#60a917;fontColor=#ffffff;strokeColor=#2D7600;fontSize=8;" value="Apply Seal" vertex="1">
+          <mxGeometry height="35" width="50" x="690" y="508" as="geometry" />
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-70" edge="1" parent="1" source="MVATHw5-VSXownZHb5dM-66" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="MVATHw5-VSXownZHb5dM-69">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-66" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=9;fillColor=#6a00ff;strokeColor=#3700CC;fontColor=#ffffff;" value="Destination Keeper" vertex="1">
+          <mxGeometry height="20" width="60" x="685" y="635" as="geometry" />
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-67" edge="1" parent="1" source="MVATHw5-VSXownZHb5dM-63" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="MVATHw5-VSXownZHb5dM-66" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="790" y="645" as="sourcePoint" />
+            <mxPoint x="890" y="645" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-68" connectable="0" parent="MVATHw5-VSXownZHb5dM-67" style="edgeLabel;resizable=0;html=1;inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;;align=center;verticalAlign=middle;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=9;" value="Runner" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-69" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fontSize=9;fillColor=#fa6800;strokeColor=#C73500;fontColor=#000000;" value="Missing information?" vertex="1">
+          <mxGeometry height="50" width="80" x="800" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-71" edge="1" parent="1" source="MVATHw5-VSXownZHb5dM-69" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="MVATHw5-VSXownZHb5dM-60" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="940" y="575" as="sourcePoint" />
+            <mxPoint x="940" y="608" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-72" connectable="0" parent="MVATHw5-VSXownZHb5dM-71" style="edgeLabel;resizable=0;html=1;inheritText=1;;align=center;verticalAlign=middle;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="YES" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-74" edge="1" parent="1" source="MVATHw5-VSXownZHb5dM-69" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="MVATHw5-VSXownZHb5dM-76" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="980" y="625" as="sourcePoint" />
+            <mxPoint x="930" y="645" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-75" connectable="0" parent="MVATHw5-VSXownZHb5dM-74" style="edgeLabel;resizable=0;html=1;inheritText=1;;align=center;verticalAlign=middle;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="NO" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-76" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;fontSize=9;fillColor=#60a917;fontColor=#ffffff;strokeColor=#2D7600;" value="Workflow Complete" vertex="1">
+          <mxGeometry height="50" width="50" x="950" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="MVATHw5-VSXownZHb5dM-77" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;fontSize=17;fontStyle=5;fontFamily=Times New Roman;" value="Current Workflow" vertex="1">
+          <mxGeometry height="35" width="220" x="730" y="270" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="w09-1" name="02 Design">
+    <mxGraphModel dx="1497" dy="814" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=0;fontSize=26;fontStyle=1;align=left;verticalAlign=top;fillColor=#fa6800;strokeColor=#C73500;fontColor=#000000;" value="CIT 140 Week 9 — 02 Design" vertex="1">
+          <mxGeometry height="40" width="1000" x="40" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="prompt" parent="1" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=16;fillColor=#dae8fc;strokeColor=#6c8ebf;gradientColor=#7ea6e0;" value="Proposed Workflow Description&#xa;&#xa;My proposed design uses a small request interface instead of manually entering information into a shared spreadsheet. The desk clerk would enter the request, and the system would assign a request ID and validate the required information against the existing directory before allowing it to be dispatched.&#xa;If everything checks out, the request is marked Ready for Dispatch and passed to the runner. The runner delivers it to the correct keeper, who acknowledges receipt. Each status change records who made the change and when.&#xa;If information is missing or incorrect, the system marks the request Awaiting Clarification and prevents dispatch. The desk clerk would contact the requester, record the correction, and submit the request for validation again. The original information would remain in the request history.&#xa;This approach should reduce opportunities for human error while maintaining accountability throughout the process. However, it is only a proposed design and would still require development, testing, training, and approval before implementation." vertex="1">
+          <mxGeometry height="260" width="1000" x="40" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="zR6N6gG6pXpfrKq2ToZN-13" edge="1" parent="1" source="zR6N6gG6pXpfrKq2ToZN-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#cce5ff;strokeColor=#36393d;" target="zR6N6gG6pXpfrKq2ToZN-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zR6N6gG6pXpfrKq2ToZN-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#cce5ff;strokeColor=#36393d;" value="Desk Clerk: Receives Request&lt;div&gt;Enter requester, contact, reference, destination, and summary into the proposed interface. System assigns a Request ID.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="500" x="280" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="zR6N6gG6pXpfrKq2ToZN-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#cce5ff;strokeColor=#36393d;" value="2. System: Validate Request&lt;div&gt;Are required fields complete and does the reference match the destination directory?&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="500" x="280" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="zR6N6gG6pXpfrKq2ToZN-12" edge="1" parent="1" source="zR6N6gG6pXpfrKq2ToZN-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zR6N6gG6pXpfrKq2ToZN-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zR6N6gG6pXpfrKq2ToZN-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;" value="Ready for Dispatch:&lt;div&gt;System records status and prepares runner view without contact details.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="230" x="290" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="zR6N6gG6pXpfrKq2ToZN-9" edge="1" parent="1" source="zR6N6gG6pXpfrKq2ToZN-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zR6N6gG6pXpfrKq2ToZN-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zR6N6gG6pXpfrKq2ToZN-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;gradientColor=#ea6b66;strokeColor=#b85450;" value="&lt;div&gt;Awaiting Clarification&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;System records missing or invalid information. Dispatch blocked.&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="230" x="560" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="zR6N6gG6pXpfrKq2ToZN-11" edge="1" parent="1" source="zR6N6gG6pXpfrKq2ToZN-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zR6N6gG6pXpfrKq2ToZN-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zR6N6gG6pXpfrKq2ToZN-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;" value="&lt;div&gt;Runner Delivers&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Runner receives ID, reference and destination. Status becomes In Delivery.&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="230" x="290" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="zR6N6gG6pXpfrKq2ToZN-10" edge="1" parent="1" source="zR6N6gG6pXpfrKq2ToZN-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zR6N6gG6pXpfrKq2ToZN-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zR6N6gG6pXpfrKq2ToZN-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;gradientColor=#ea6b66;strokeColor=#b85450;" value="&lt;div&gt;Clerk Requests Correction&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Desk clerk contacts requester, records corrected details and preserves history.&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="230" x="560" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="zR6N6gG6pXpfrKq2ToZN-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;" value="&lt;div&gt;Keeper Acknowledges&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Keeper confirms receipt. System records staff member, time and Received status.&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="230" x="290" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="zR6N6gG6pXpfrKq2ToZN-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;gradientColor=#ea6b66;strokeColor=#b85450;" value="&lt;div&gt;Revalidate Request&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;System checks corrected details. If valid, return to dispatch. Otherwise, remain Awaiting Clarification.&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="230" x="560" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="zR6N6gG6pXpfrKq2ToZN-14" edge="1" parent="1" source="zR6N6gG6pXpfrKq2ToZN-2" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endWidth=52;endSize=12;fillColor=#60a917;strokeColor=#2D7600;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.25;exitY=1;exitDx=0;exitDy=0;" target="zR6N6gG6pXpfrKq2ToZN-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="960" y="520" as="sourcePoint" />
+            <mxPoint x="960" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zR6N6gG6pXpfrKq2ToZN-15" connectable="0" parent="zR6N6gG6pXpfrKq2ToZN-14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="YES" vertex="1">
+          <mxGeometry relative="1" x="-0.0406" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zR6N6gG6pXpfrKq2ToZN-16" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endWidth=57;endSize=11;fillColor=light-dark(#E51400,#FF0000);strokeColor=#B20000;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="zR6N6gG6pXpfrKq2ToZN-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="675" y="520" as="sourcePoint" />
+            <mxPoint x="970" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zR6N6gG6pXpfrKq2ToZN-19" connectable="0" parent="zR6N6gG6pXpfrKq2ToZN-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="NO" vertex="1">
+          <mxGeometry relative="1" x="0.0271" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="w09-2" name="03 Traceability">
+    <mxGraphModel dx="1245" dy="677" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=0;fontSize=26;fontStyle=1;align=left;verticalAlign=top;fillColor=#fa6800;strokeColor=#C73500;fontColor=#000000;" value="CIT 140 Week 9 — 03 Traceability" vertex="1">
+          <mxGeometry height="40" width="1000" x="40" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="prompt" parent="1" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=12;fontStyle=0;fillColor=#dae8fc;gradientColor=#7ea6e0;strokeColor=#6c8ebf;" value="Current Process: Today the clerk copies a paper slip into a spreadsheet without requiredfield checks, then seals it and sends it to the outgoing tray. The runner picks the destination from the slip, and the keeper may be the first person to catch a missing or incorrect detail. Status is free text, and it does not consistently identify who changed it or when. Under the proposal, the desk validates required fields and the reference/ destination combination before dispatch. Requests that fail stay with the desk until corrected and rechecked. Each handoff and status change would be recorded, and role-based access would separate contact details from delivery information. &#xa;&#xa;Data quality: Required fields, directory matching, correction history, and revalidation reduce opportunities for incomplete or conflicting data. The interface should not quietly replace an incorrect reference. &#xa;&#xa;Access: Desk contact details would be restricted by role, including on exported or printed runner slips. Actual permission enforcement, audit logging, and directory behavior still need to be built and tested." vertex="1">
+          <mxGeometry height="160" width="1000" x="40" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="GlCiMWkzsJfyI1Iwu1g1-1" parent="1" style="shape=table;startSize=0;container=1;collapsible=0;childLayout=tableLayout;fixedHeader=1;tableRender=collapsed;" value="" vertex="1">
+          <mxGeometry height="580" width="930" x="100" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="GlCiMWkzsJfyI1Iwu1g1-2" parent="GlCiMWkzsJfyI1Iwu1g1-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=light-dark(#000000,#000000);collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;swimlaneFillColor=light-dark(#0050EF,#FFFFFF);" value="" vertex="1">
+          <mxGeometry height="82" width="930" as="geometry" />
+        </mxCell>
+        <mxCell id="GlCiMWkzsJfyI1Iwu1g1-3" parent="GlCiMWkzsJfyI1Iwu1g1-2" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=#6c8ebf;overflow=hidden;fillColor=#dae8fc;pointerEvents=1;gradientColor=#7ea6e0;fontSize=16;" value="Requirement" vertex="1">
+          <mxGeometry height="82" width="233" as="geometry">
+            <mxRectangle height="82" width="233" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GlCiMWkzsJfyI1Iwu1g1-4" parent="GlCiMWkzsJfyI1Iwu1g1-2" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=#6c8ebf;overflow=hidden;fillColor=#dae8fc;pointerEvents=1;gradientColor=#7ea6e0;fontSize=16;" value="Design Element" vertex="1">
+          <mxGeometry height="82" width="232" x="233" as="geometry">
+            <mxRectangle height="82" width="232" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GlCiMWkzsJfyI1Iwu1g1-5" parent="GlCiMWkzsJfyI1Iwu1g1-2" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=#6c8ebf;overflow=hidden;fillColor=#dae8fc;pointerEvents=1;gradientColor=#7ea6e0;fontSize=16;" value="Use Case" vertex="1">
+          <mxGeometry height="82" width="233" x="465" as="geometry">
+            <mxRectangle height="82" width="233" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GlCiMWkzsJfyI1Iwu1g1-6" parent="GlCiMWkzsJfyI1Iwu1g1-2" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=#6c8ebf;overflow=hidden;fillColor=#dae8fc;pointerEvents=1;gradientColor=#7ea6e0;fontSize=16;" value="Validation" vertex="1">
+          <mxGeometry height="82" width="232" x="698" as="geometry">
+            <mxRectangle height="82" width="232" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GlCiMWkzsJfyI1Iwu1g1-7" parent="GlCiMWkzsJfyI1Iwu1g1-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=light-dark(#000000,#000000);collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;swimlaneFillColor=light-dark(#0050EF,#FFFFFF);fontColor=light-dark(#000000,#000000);fontSize=10;" value="" vertex="1">
+          <mxGeometry height="84" width="930" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="GlCiMWkzsJfyI1Iwu1g1-8" parent="GlCiMWkzsJfyI1Iwu1g1-7" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=light-dark(#000000,#000000);overflow=hidden;fillColor=light-dark(#0050EF,#FFFFFF);pointerEvents=1;fontColor=light-dark(#000000,#000000);fontSize=10;fontStyle=0" value="&lt;div&gt;AR-01 — Desk&lt;/div&gt;&lt;div&gt;clerk, W09-S02/&lt;/div&gt;&lt;div&gt;S01&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="84" width="233" as="geometry">
+            <mxRectangle height="84" width="233" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GlCiMWkzsJfyI1Iwu1g1-9" parent="GlCiMWkzsJfyI1Iwu1g1-7" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=light-dark(#000000,#000000);overflow=hidden;fillColor=light-dark(#0050EF,#FFFFFF);pointerEvents=1;fontColor=light-dark(#000000,#000000);fontSize=10;" value="Request record and&lt;br/&gt;intake step 1" vertex="1">
+          <mxGeometry height="84" width="232" x="233" as="geometry">
+            <mxRectangle height="84" width="232" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GlCiMWkzsJfyI1Iwu1g1-10" parent="GlCiMWkzsJfyI1Iwu1g1-7" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=light-dark(#000000,#000000);overflow=hidden;fillColor=light-dark(#0050EF,#FFFFFF);pointerEvents=1;fontColor=light-dark(#000000,#000000);fontSize=10;" value="Keeps all six identifying&lt;br/&gt;fields together under one&lt;br/&gt;request ID rather than&lt;br/&gt;relying on a spreadsheet&lt;br/&gt;row and paper slip.&amp;nbsp;" vertex="1">
+          <mxGeometry height="84" width="233" x="465" as="geometry">
+            <mxRectangle height="84" width="233" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GlCiMWkzsJfyI1Iwu1g1-11" parent="GlCiMWkzsJfyI1Iwu1g1-7" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=light-dark(#000000,#000000);overflow=hidden;fillColor=light-dark(#0050EF,#FFFFFF);pointerEvents=1;fontColor=light-dark(#000000,#000000);fontSize=10;" value="Open N01, verify ID,&lt;br/&gt;requester, contact, reference,&lt;br/&gt;destination and summary;&lt;br/&gt;find the same ID at handoff.&amp;nbsp;" vertex="1">
+          <mxGeometry height="84" width="232" x="698" as="geometry">
+            <mxRectangle height="84" width="232" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GlCiMWkzsJfyI1Iwu1g1-12" parent="GlCiMWkzsJfyI1Iwu1g1-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=light-dark(#000000,#000000);collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;swimlaneFillColor=light-dark(#0050EF,#FFFFFF);fontColor=light-dark(#000000,#000000);fontSize=10;" value="" vertex="1">
+          <mxGeometry height="83" width="930" y="166" as="geometry" />
+        </mxCell>
+        <mxCell id="GlCiMWkzsJfyI1Iwu1g1-13" parent="GlCiMWkzsJfyI1Iwu1g1-12" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=light-dark(#000000,#000000);overflow=hidden;fillColor=light-dark(#0050EF,#FFFFFF);pointerEvents=1;fontColor=light-dark(#000000,#000000);fontSize=10;fontStyle=0" value="&lt;div&gt;AR-02 — Desk&lt;/div&gt;&lt;div&gt;clerk, W09-S02/&lt;/div&gt;&lt;div&gt;S01&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="83" width="233" as="geometry">
+            <mxRectangle height="83" width="233" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GlCiMWkzsJfyI1Iwu1g1-14" parent="GlCiMWkzsJfyI1Iwu1g1-12" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=light-dark(#000000,#000000);overflow=hidden;fillColor=light-dark(#0050EF,#FFFFFF);pointerEvents=1;fontColor=light-dark(#000000,#000000);fontSize=10;" value="Validation decision step&lt;br/&gt;2; clarification step 2a&amp;nbsp;" vertex="1">
+          <mxGeometry height="83" width="232" x="233" as="geometry">
+            <mxRectangle height="83" width="232" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GlCiMWkzsJfyI1Iwu1g1-15" parent="GlCiMWkzsJfyI1Iwu1g1-12" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=light-dark(#000000,#000000);overflow=hidden;fillColor=light-dark(#0050EF,#FFFFFF);pointerEvents=1;fontColor=light-dark(#000000,#000000);fontSize=10;" value="Stops incomplete or&lt;br/&gt;mismatched requests&lt;br/&gt;before they reach the&lt;br/&gt;runner.&amp;nbsp;" vertex="1">
+          <mxGeometry height="83" width="233" x="465" as="geometry">
+            <mxRectangle height="83" width="233" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GlCiMWkzsJfyI1Iwu1g1-16" parent="GlCiMWkzsJfyI1Iwu1g1-12" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=light-dark(#000000,#000000);overflow=hidden;fillColor=light-dark(#0050EF,#FFFFFF);pointerEvents=1;fontColor=light-dark(#000000,#000000);fontSize=10;" value="Enter E01 with blank&lt;br/&gt;destination and CK-099;&lt;br/&gt;confirm dispatch is blocked&lt;br/&gt;and a clear correction action&lt;br/&gt;appears.&amp;nbsp;" vertex="1">
+          <mxGeometry height="83" width="232" x="698" as="geometry">
+            <mxRectangle height="83" width="232" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GlCiMWkzsJfyI1Iwu1g1-17" parent="GlCiMWkzsJfyI1Iwu1g1-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=light-dark(#000000,#000000);collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;swimlaneFillColor=light-dark(#0050EF,#FFFFFF);fontColor=light-dark(#000000,#000000);fontSize=10;" value="" vertex="1">
+          <mxGeometry height="82" width="930" y="249" as="geometry" />
+        </mxCell>
+        <mxCell id="GlCiMWkzsJfyI1Iwu1g1-18" parent="GlCiMWkzsJfyI1Iwu1g1-17" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=light-dark(#000000,#000000);overflow=hidden;fillColor=light-dark(#0050EF,#FFFFFF);pointerEvents=1;fontColor=light-dark(#000000,#000000);fontSize=10;fontStyle=0" value="&lt;div&gt;AR-03 — Runner&lt;/div&gt;&lt;div&gt;and keeper, W09-&lt;/div&gt;&lt;div&gt;S02/S03&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="82" width="233" as="geometry">
+            <mxRectangle height="82" width="233" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GlCiMWkzsJfyI1Iwu1g1-19" parent="GlCiMWkzsJfyI1Iwu1g1-17" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=light-dark(#000000,#000000);overflow=hidden;fillColor=light-dark(#0050EF,#FFFFFF);pointerEvents=1;fontColor=light-dark(#000000,#000000);fontSize=10;" value="Steps 3–5, named&lt;br/&gt;handoff and keeper&lt;br/&gt;acknowledgment&amp;nbsp;" vertex="1">
+          <mxGeometry height="82" width="232" x="233" as="geometry">
+            <mxRectangle height="82" width="232" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GlCiMWkzsJfyI1Iwu1g1-20" parent="GlCiMWkzsJfyI1Iwu1g1-17" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=light-dark(#000000,#000000);overflow=hidden;fillColor=light-dark(#0050EF,#FFFFFF);pointerEvents=1;fontColor=light-dark(#000000,#000000);fontSize=10;" value="Makes ownership and&lt;br/&gt;destination clear and&lt;br/&gt;provides evidence that&lt;br/&gt;the request reached the&lt;br/&gt;keeper.&amp;nbsp;" vertex="1">
+          <mxGeometry height="82" width="233" x="465" as="geometry">
+            <mxRectangle height="82" width="233" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GlCiMWkzsJfyI1Iwu1g1-21" parent="GlCiMWkzsJfyI1Iwu1g1-17" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=light-dark(#000000,#000000);overflow=hidden;fillColor=light-dark(#0050EF,#FFFFFF);pointerEvents=1;fontColor=light-dark(#000000,#000000);fontSize=10;" value="Follow Q-241 from desk to&lt;br/&gt;runner to East Records and&lt;br/&gt;find its keeper&lt;br/&gt;acknowledgment" vertex="1">
+          <mxGeometry height="82" width="232" x="698" as="geometry">
+            <mxRectangle height="82" width="232" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GlCiMWkzsJfyI1Iwu1g1-22" parent="GlCiMWkzsJfyI1Iwu1g1-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=light-dark(#000000,#000000);collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;swimlaneFillColor=light-dark(#0050EF,#FFFFFF);fontColor=light-dark(#000000,#000000);fontSize=10;" value="" vertex="1">
+          <mxGeometry height="83" width="930" y="331" as="geometry" />
+        </mxCell>
+        <mxCell id="GlCiMWkzsJfyI1Iwu1g1-23" parent="GlCiMWkzsJfyI1Iwu1g1-22" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=light-dark(#000000,#000000);overflow=hidden;fillColor=light-dark(#0050EF,#FFFFFF);pointerEvents=1;fontColor=light-dark(#000000,#000000);fontSize=10;fontStyle=0" value="&lt;div&gt;AR-04 — Iona,&lt;/div&gt;&lt;div&gt;W09-S02/S01&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="83" width="233" as="geometry">
+            <mxRectangle height="83" width="233" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GlCiMWkzsJfyI1Iwu1g1-24" parent="GlCiMWkzsJfyI1Iwu1g1-22" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=light-dark(#000000,#000000);overflow=hidden;fillColor=light-dark(#0050EF,#FFFFFF);pointerEvents=1;fontColor=light-dark(#000000,#000000);fontSize=10;" value="Status history and&lt;br/&gt;clarification log&amp;nbsp;" vertex="1">
+          <mxGeometry height="83" width="232" x="233" as="geometry">
+            <mxRectangle height="83" width="232" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GlCiMWkzsJfyI1Iwu1g1-25" parent="GlCiMWkzsJfyI1Iwu1g1-22" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=light-dark(#000000,#000000);overflow=hidden;fillColor=light-dark(#0050EF,#FFFFFF);pointerEvents=1;fontColor=light-dark(#000000,#000000);fontSize=10;" value="Replaces inconsistent&lt;br/&gt;free-text status with&lt;br/&gt;traceable changes and&lt;br/&gt;preserves errors rather&lt;br/&gt;than overwriting them.&amp;nbsp;" vertex="1">
+          <mxGeometry height="83" width="233" x="465" as="geometry">
+            <mxRectangle height="83" width="233" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GlCiMWkzsJfyI1Iwu1g1-26" parent="GlCiMWkzsJfyI1Iwu1g1-22" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=light-dark(#000000,#000000);overflow=hidden;fillColor=light-dark(#0050EF,#FFFFFF);pointerEvents=1;fontColor=light-dark(#000000,#000000);fontSize=10;" value="Review Q-242 and find its&lt;br/&gt;original issue, correction,&lt;br/&gt;statuses, staff identities and&lt;br/&gt;times.&amp;nbsp;" vertex="1">
+          <mxGeometry height="83" width="232" x="698" as="geometry">
+            <mxRectangle height="83" width="232" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GlCiMWkzsJfyI1Iwu1g1-27" parent="GlCiMWkzsJfyI1Iwu1g1-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=light-dark(#000000,#000000);collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;swimlaneFillColor=light-dark(#0050EF,#FFFFFF);fontColor=light-dark(#000000,#000000);fontSize=10;" value="" vertex="1">
+          <mxGeometry height="84" width="930" y="414" as="geometry" />
+        </mxCell>
+        <mxCell id="GlCiMWkzsJfyI1Iwu1g1-28" parent="GlCiMWkzsJfyI1Iwu1g1-27" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=light-dark(#000000,#000000);overflow=hidden;fillColor=light-dark(#0050EF,#FFFFFF);pointerEvents=1;fontColor=light-dark(#000000,#000000);fontSize=10;fontStyle=0" value="&lt;div&gt;AR-05 — Iona and&lt;/div&gt;&lt;div&gt;desk clerk, W09-&lt;/div&gt;&lt;div&gt;S02/S03&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="84" width="233" as="geometry">
+            <mxRectangle height="84" width="233" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GlCiMWkzsJfyI1Iwu1g1-29" parent="GlCiMWkzsJfyI1Iwu1g1-27" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=light-dark(#000000,#000000);overflow=hidden;fillColor=light-dark(#0050EF,#FFFFFF);pointerEvents=1;fontColor=light-dark(#000000,#000000);fontSize=10;" value="Role-based views and&lt;br/&gt;delivery slip&amp;nbsp;" vertex="1">
+          <mxGeometry height="84" width="232" x="233" as="geometry">
+            <mxRectangle height="84" width="232" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GlCiMWkzsJfyI1Iwu1g1-30" parent="GlCiMWkzsJfyI1Iwu1g1-27" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=light-dark(#000000,#000000);overflow=hidden;fillColor=light-dark(#0050EF,#FFFFFF);pointerEvents=1;fontColor=light-dark(#000000,#000000);fontSize=10;" value="Runner does not need&lt;br/&gt;contact information to&lt;br/&gt;complete a delivery.&amp;nbsp;" vertex="1">
+          <mxGeometry height="84" width="233" x="465" as="geometry">
+            <mxRectangle height="84" width="233" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GlCiMWkzsJfyI1Iwu1g1-31" parent="GlCiMWkzsJfyI1Iwu1g1-27" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=light-dark(#000000,#000000);overflow=hidden;fillColor=light-dark(#0050EF,#FFFFFF);pointerEvents=1;fontColor=light-dark(#000000,#000000);fontSize=10;" value="Compare desk and runner&lt;br/&gt;views; ensure the runner&lt;br/&gt;cannot view the requester&lt;br/&gt;contact.&amp;nbsp;" vertex="1">
+          <mxGeometry height="84" width="232" x="698" as="geometry">
+            <mxRectangle height="84" width="232" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GlCiMWkzsJfyI1Iwu1g1-32" parent="GlCiMWkzsJfyI1Iwu1g1-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=#001DBC;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;swimlaneFillColor=light-dark(#0050EF,#FFFFFF);fontColor=light-dark(#000000,#000000);fontSize=10;" value="" vertex="1">
+          <mxGeometry height="82" width="930" y="498" as="geometry" />
+        </mxCell>
+        <mxCell id="GlCiMWkzsJfyI1Iwu1g1-33" parent="GlCiMWkzsJfyI1Iwu1g1-32" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=light-dark(#000000,#000000);overflow=hidden;fillColor=light-dark(#0050EF,#FFFFFF);pointerEvents=1;fontColor=light-dark(#000000,#000000);fontSize=10;fontStyle=0" value="&lt;div&gt;AR-06 — Desk&lt;/div&gt;&lt;div&gt;and runner reps,&lt;/div&gt;&lt;div&gt;W09-S02/S04&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="82" width="233" as="geometry">
+            <mxRectangle height="82" width="233" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GlCiMWkzsJfyI1Iwu1g1-34" parent="GlCiMWkzsJfyI1Iwu1g1-32" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=light-dark(#000000,#000000);overflow=hidden;fillColor=light-dark(#0050EF,#FFFFFF);pointerEvents=1;fontColor=light-dark(#000000,#000000);fontSize=10;" value="Written state/error&lt;br/&gt;instructions and future&lt;br/&gt;interface accessibility&lt;br/&gt;rules&amp;nbsp;" vertex="1">
+          <mxGeometry height="82" width="232" x="233" as="geometry">
+            <mxRectangle height="82" width="232" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GlCiMWkzsJfyI1Iwu1g1-35" parent="GlCiMWkzsJfyI1Iwu1g1-32" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=light-dark(#000000,#000000);overflow=hidden;fillColor=light-dark(#0050EF,#FFFFFF);pointerEvents=1;fontColor=light-dark(#000000,#000000);fontSize=10;" value="Staff need to understand&lt;br/&gt;decisions without color,&lt;br/&gt;and the interface should&lt;br/&gt;be navigable without a&lt;br/&gt;mouse.&amp;nbsp;" vertex="1">
+          <mxGeometry height="82" width="233" x="465" as="geometry">
+            <mxRectangle height="82" width="233" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GlCiMWkzsJfyI1Iwu1g1-36" parent="GlCiMWkzsJfyI1Iwu1g1-32" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=light-dark(#000000,#000000);overflow=hidden;fillColor=light-dark(#0050EF,#FFFFFF);pointerEvents=1;fontColor=light-dark(#000000,#000000);fontSize=10;" value="Read the error and next&lt;br/&gt;action in text; during&lt;br/&gt;implementation test labels,&lt;br/&gt;focus order and keyboard&lt;br/&gt;controls.&amp;nbsp;" vertex="1">
+          <mxGeometry height="82" width="232" x="698" as="geometry">
+            <mxRectangle height="82" width="232" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="w09-3" name="04 Walkthroughs">
+    <mxGraphModel dx="1245" dy="677" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=0;fontSize=26;fontStyle=1;align=left;verticalAlign=top;fillColor=#fa6800;strokeColor=#C73500;fontColor=#000000;" value="CIT 140 Week 9 — 04 Walkthroughs" vertex="1">
+          <mxGeometry height="50" width="1000" x="40" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="prompt" parent="1" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=16;fillColor=#dae8fc;gradientColor=#7ea6e0;strokeColor=#6c8ebf;" value="N01: actual route / expected outcome / gap / revision or supported no-change. E01: route before and after supplied correction / outcome / gap / revision. Add assumptions, risks and next checks.&#xa;&#xa;N01 – Complete Request (Q-241)&#xa;Route: Desk enters request → System validates CK-042 matches East Records → Ready for Dispatch → Runner delivers → Keeper acknowledges receipt → Received.&#xa;Expected Outcome: Request reaches the correct keeper without requiring clarification.&#xa;Gap/Revision: Clarified that the runner updates the delivery handoff and the keeper acknowledges receipt. Both actions record the staff member and timestamp.&#xa;&#xa;E01 – Incomplete Request (Q-242)&#xa;Route: Desk enters request → System identifies missing destination and invalid CK-099 → Awaiting Clarification → Requester provides CK-042 / East Records → Desk records correction → System revalidates → Runner delivers → Keeper acknowledges → Received.&#xa;Expected Outcome: Incomplete requests cannot be dispatched until corrected and validated.&#xa;Gap/Revision: Clarified that corrected requests must go through validation again before dispatch. Original values and corrections are preserved in the request history.&#xa;&#xa;Assumptions, Risks &amp; Next Checks&#xa;Assumption: The existing directory is accurate and maintained.&#xa;Risk: Outdated directory information or system downtime could delay requests.&#xa;Next Checks: Test validation, correction history, role-based access, and status tracking before implementation.&#xa;" vertex="1">
+          <mxGeometry height="470" width="1000" x="40" y="100" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
