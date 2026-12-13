@@ -32,8 +32,7 @@ This is a design-level review, not client approval or a deployed service.
 - [First Trial Plan Editable](https://github.com/Acetamin1102/CIT140-Portfolio/blob/main/First_Trial_Plan/Temple_Craig_CIT140_FinalTrialPlan.docx)
 - [First Trial Plan PDF](https://github.com/Acetamin1102/CIT140-Portfolio/blob/main/First_Trial_Plan/Temple_Craig_CIT140_First_Trial_Plan_150_points.pdf)
 
-# Craig Temple’s CIT 140 Portfolio
-
+#Final Links:
 ## Final Client Handoff
 - [Client Report Editable](https://github.com/Acetamin1102/CIT140-Portfolio/blob/main/Final/Temple_Craig_CIT140_Orison_Keep_Client_Report.docx)
 - [Client Report PDF](https://github.com/Acetamin1102/CIT140-Portfolio/blob/main/Final/Temple_Craig_CIT140_Orison_Keep_Client_Report.pdf)
