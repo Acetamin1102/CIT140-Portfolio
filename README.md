@@ -45,7 +45,7 @@ This is a design-level review, not client approval or a deployed service.
 - [First Trial Plan (PDF)](https://github.com/Acetamin1102/CIT140-Portfolio/blob/main/First_Trial_Plan/Temple_Craig_CIT140_First_Trial_Plan_150_points.pdf)
 
 ## Earlier Coursework
-The [Week 8 portfolio and course index](Week08/Artifact/Temple_Craig_CIT140_Portfolio_Review.pdf) links to the original Weeks 1–7 work. Earlier artifacts and receipts are in their original folders.
+The Week 8 portfolio and course index links to the original Weeks 1–7 work, earlier artifacts and receipts are in their original folders.
 - [Week 08 Resource] (https://github.com/Acetamin1102/CIT140-Portfolio/blob/main/Week08/Artifact/Temple_Craig_CIT140_Portfolio_Review.pdf)
 - [Week 09 Design] (https://github.com/Acetamin1102/CIT140-Portfolio/blob/main/Week09/Artifact/Temple_Craig_CIT140_Week09_Design.pdf)
 
