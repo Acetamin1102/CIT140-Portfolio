@@ -3,7 +3,7 @@
 ## Final Client Handoff
 - [Client Report Editable](https://github.com/Acetamin1102/CIT140-Portfolio/blob/main/Final/Temple_Craig_CIT140_Orison_Keep_Client_Report.docx)
 - [Client Report PDF](https://github.com/Acetamin1102/CIT140-Portfolio/blob/main/Final/Temple_Craig_CIT140_Orison_Keep_Client_Report.pdf)
-- [Final Presentation Video (Word)](https://drive.google.com/file/d/1L3pUddLgODT5zol-ZmNTqAJu0qXsnvG1/view?usp=drive_link)
+- [Final Presentation Video (Link here)](https://drive.google.com/file/d/1L3pUddLgODT5zol-ZmNTqAJu0qXsnvG1/view?usp=drive_link)
 - [Final Presentation (Slides PDF)](https://github.com/Acetamin1102/CIT140-Portfolio/blob/main/Final/Temple_Craig_CIT140_Final_Presentation.pdf)
 - [Final Presentation Script (Word)](https://github.com/Acetamin1102/CIT140-Portfolio/blob/main/Final/Temple_Craig_CIT140_FinalPresentationScript.docx)
 
