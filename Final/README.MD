@@ -7,6 +7,7 @@
 - [Final Presentation (Slides PDF)](https://github.com/Acetamin1102/CIT140-Portfolio/blob/main/Final/Temple_Craig_CIT140_Final_Presentation.pdf)
 - [Final Presentation Script (Word)](https://github.com/Acetamin1102/CIT140-Portfolio/blob/main/Final/Temple_Craig_CIT140_FinalPresentationScript.docx)
 - [Career Note](https://github.com/Acetamin1102/CIT140-Portfolio/blob/main/Final/Temple_Craig_CIT140_Career_Note.docx)
+- [Final Receipt](https://github.com/Acetamin1102/CIT140-Portfolio/blob/main/Final/Receipt/CIT140-Final-Receipt.pdf)
 
 ## First Trial Plan (separate Canvas assignment)
 - [Editable plan (Word)](https://github.com/Acetamin1102/CIT140-Portfolio/blob/main/First_Trial_Plan/Temple_Craig_CIT140_FinalTrialPlan.docx)
