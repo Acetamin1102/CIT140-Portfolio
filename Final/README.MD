@@ -11,6 +11,9 @@
 - [Editable plan (Word)](https://github.com/Acetamin1102/CIT140-Portfolio/blob/main/First_Trial_Plan/Temple_Craig_CIT140_FinalTrialPlan.docx)
 - [First Trial Plan (PDF)](https://github.com/Acetamin1102/CIT140-Portfolio/blob/main/First_Trial_Plan/Temple_Craig_CIT140_First_Trial_Plan_150_points.pdf)
 
+##Safe Guards and Acceptance Testing
+- [Safeguard Design Review PDF](https://github.com/Acetamin1102/CIT140-Portfolio/blob/main/Week10-11/Artifact/Temple_Craig_CIT140_Design_Review.pdf)
+
 ## Earlier Coursework
 The [Week 8 portfolio and course index](Week08/Artifact/Temple_Craig_CIT140_Portfolio_Review.pdf) links to the original Weeks 1–7 work. Earlier artifacts and receipts are in their original folders.
 - [Week 08 Resource] (https://github.com/Acetamin1102/CIT140-Portfolio/blob/main/Week08/Artifact/Temple_Craig_CIT140_Portfolio_Review.pdf)
